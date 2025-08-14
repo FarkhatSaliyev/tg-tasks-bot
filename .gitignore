@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# env & creds
+.env
+creds/
+creds/*.json
+service-account.json
+*.key
+*.pem
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
